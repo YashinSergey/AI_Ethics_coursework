@@ -1,0 +1,27 @@
+# Файлы Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Файлы Jupyter
+.ipynb_checkpoints/
+
+# Локальные файлы IDE
+.idea/
+.vscode/
+
+# Системные файлы
+.DS_Store
+
+# Временные файлы
+*.tmp
+*.log
+
+# Артефакты проверки верстки
+report/rendered/
